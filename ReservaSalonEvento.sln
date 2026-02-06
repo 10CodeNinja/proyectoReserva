@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReservaSalonEvento", "ReservaSalonEvento\ReservaSalonEvento.csproj", "{AC18CB83-ADC7-4B4F-9CC9-8D65271E7C28}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC18CB83-ADC7-4B4F-9CC9-8D65271E7C28}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC18CB83-ADC7-4B4F-9CC9-8D65271E7C28}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC18CB83-ADC7-4B4F-9CC9-8D65271E7C28}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC18CB83-ADC7-4B4F-9CC9-8D65271E7C28}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3DBAF075-B64A-4053-B772-923D4FDB9769}
+	EndGlobalSection
+EndGlobal
